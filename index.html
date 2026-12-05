@@ -76,7 +76,7 @@ header{
   position:fixed;top:0;left:0;right:0;z-index:50;
   display:flex;align-items:center;justify-content:space-between;
   padding:12px 5vw;
-  background:linear-gradient(180deg,rgba(247,242,223,.96),rgba(247,242,223,0));
+  background:rgba(247,242,223,.97);border-bottom:2px solid var(--ink);
   animation:fadeDown .8s ease both;
 }
 @keyframes fadeDown{from{opacity:0;transform:translateY(-20px)}to{opacity:1;transform:none}}
@@ -319,6 +319,7 @@ footer .lgpd-note{margin-top:14px;font-size:.72rem;color:#8f876f;max-width:60ch;
 }
 </style>
 
+
 <style id="pin-css">
 .pin{position:relative;height:260vh;background:#151310;color:#f7f2df}
 .pin-stick{position:sticky;top:0;height:100vh;overflow:hidden;display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:3vw;padding:80px 6vw 40px}
@@ -376,8 +377,9 @@ footer .lgpd-note{margin-top:14px;font-size:.72rem;color:#8f876f;max-width:60ch;
 
 <!-- seção 1: destaque -->
 
-<section class="pin" id="vitrine" style="padding:0"><div class="pin-stick"><div class="pin-stage"><div class="pin-glow"></div><img class="pin-img" src="img/prod-a.webp" alt="Scooter adventure branca, vista frontal, imagem ilustrativa" width="928" height="1152" loading="lazy"><img class="pin-img" src="img/prod-b.webp" alt="Scooter adventure branca, vista lateral, imagem ilustrativa" width="928" height="1152" loading="lazy"></div><div class="pin-copy"><div class="pin-step on"><small>Vitrine · 1 de 2</small><h3>Presença de moto grande</h3><p>Estilo adventure, farol duplo em LED e proteções laterais. Silenciosa e sem gasolina.</p><a href="https://wa.me/5521993876390?text=Ol%C3%A1!%20Quero%20saber%20mais%20sobre%20a%20scooter%20em%20destaque." target="_blank" rel="noopener">Perguntar no WhatsApp</a></div><div class="pin-step"><small>Vitrine · 2 de 2</small><h3>Do centro de Nilópolis para a rua</h3><p>Cartão em até 18x, conforme a loja anuncia. Cores e disponibilidade: confirme pelo WhatsApp.</p><a href="https://wa.me/5521993876390?text=Ol%C3%A1!%20Quero%20saber%20mais%20sobre%20a%20scooter%20em%20destaque." target="_blank" rel="noopener">Perguntar no WhatsApp</a></div></div><div class="pin-note">Imagens ilustrativas geradas por IA a partir de fotos publicadas pela loja.</div><div class="pin-bar"><i></i></div></div></section>
 <!-- seção 2: diferenciais -->
+
+<section class="pin" id="vitrine" style="padding:0"><div class="pin-stick"><div class="pin-stage"><div class="pin-glow"></div><img class="pin-img" src="img/prod-a.webp" alt="Scooter adventure branca, vista frontal, imagem ilustrativa" width="928" height="1152" loading="lazy"><img class="pin-img" src="img/prod-b.webp" alt="Scooter adventure branca, vista lateral, imagem ilustrativa" width="928" height="1152" loading="lazy"></div><div class="pin-copy"><div class="pin-step on"><small>Vitrine · 1 de 2</small><h3>Presença de moto grande</h3><p>Estilo adventure, farol duplo em LED e proteções laterais. Silenciosa e sem gasolina.</p><a href="https://wa.me/5521993876390?text=Ol%C3%A1!%20Quero%20saber%20mais%20sobre%20a%20scooter%20em%20destaque." target="_blank" rel="noopener">Perguntar no WhatsApp</a></div><div class="pin-step"><small>Vitrine · 2 de 2</small><h3>Do centro de Nilópolis para a rua</h3><p>Cartão em até 18x, conforme a loja anuncia. Cores e disponibilidade: confirme pelo WhatsApp.</p><a href="https://wa.me/5521993876390?text=Ol%C3%A1!%20Quero%20saber%20mais%20sobre%20a%20scooter%20em%20destaque." target="_blank" rel="noopener">Perguntar no WhatsApp</a></div></div><div class="pin-note">Imagens ilustrativas geradas por IA a partir de fotos publicadas pela loja.</div><div class="pin-bar"><i></i></div></div></section>
 <section class="benefits">
   <div class="sec-head reveal">
     <span class="tag">Por que elétrica</span>
@@ -507,13 +509,14 @@ try{
 }catch(e){ck.classList.add('show');document.getElementById('cookieOk').onclick=()=>ck.classList.remove('show');}
 </script>
 
+
 <script id="pin-js">
 (function(){var s=document.getElementById('vitrine');if(!s)return;var imgs=[].slice.call(s.querySelectorAll('.pin-img')),steps=[].slice.call(s.querySelectorAll('.pin-step')),bar=s.querySelector('.pin-bar i'),glow=s.querySelector('.pin-glow'),n=imgs.length;
 if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;
 function f(){var r=s.getBoundingClientRect(),tot=s.offsetHeight-innerHeight,p=Math.min(1,Math.max(0,-r.top/tot)),x=p*n*0.9999,i=Math.floor(x),t=x-i;
 imgs.forEach(function(im,k){var o=0,tx=0,sc=1,ro=0;
-if(k===i){o=t<.8?1:1-(t-.8)/.2;tx=-t*18;sc=1+t*.06;ro=-t*7}
-else if(k===i+1&&t>.8){o=(t-.8)/.2;tx=(1-(t-.8)/.2)*40;sc=.94;ro=5}
+if(k===i){o=t<.8?1:1-(t-.8)/.2;tx=-t*5;sc=1+t*.06;ro=-t*7}
+else if(k===i+1&&t>.8){o=(t-.8)/.2;tx=(1-(t-.8)/.2)*22;sc=.94;ro=5}
 else if(k===i-1&&t<.2){o=1-t/.2;}
 im.style.opacity=o;im.style.transform='translateX('+tx+'%) scale('+sc+') rotate('+ro+'deg)'});
 steps.forEach(function(e,k){e.classList.toggle('on',k===Math.min(n-1,i))});
