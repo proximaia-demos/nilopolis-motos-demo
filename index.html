@@ -1,0 +1,514 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>Nilópolis Motos Elétricas — Motos elétricas no centro de Nilópolis | Demo Próxima IA</title>
+<meta name="description" content="Nilópolis Motos Elétricas: motos, scooters e bikes elétricas no centro de Nilópolis. Cartão em até 18x. Consulte pelo WhatsApp.">
+<link rel="canonical" href="https://proximaia-30.github.io/nilopolis-motos-demo/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Nilópolis Motos Elétricas">
+<meta property="og:description" content="Motos, scooters e bikes elétricas no centro de Nilópolis. Cartão em até 18x.">
+<meta property="og:url" content="https://proximaia-30.github.io/nilopolis-motos-demo/">
+<meta property="og:image" content="https://proximaia-30.github.io/nilopolis-motos-demo/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23ffd61f'/%3E%3Ccircle cx='32' cy='32' r='30' fill='none' stroke='%23111' stroke-width='4'/%3E%3Ctext x='32' y='42' font-size='30' font-weight='900' text-anchor='middle' font-family='sans-serif'%3EN%3C/text%3E%3C/svg%3E">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Store",
+  "name": "Nilópolis Motos Elétricas",
+  "description": "Loja de motos, scooters e bikes elétricas em Nilópolis, RJ.",
+  "url": "https://proximaia-30.github.io/nilopolis-motos-demo/",
+  "sameAs": ["https://www.instagram.com/nilopolismotoseletricas/"],
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Av. Getúlio Vargas, 2176 - Centro",
+    "addressLocality": "Nilópolis",
+    "addressRegion": "RJ",
+    "addressCountry": "BR"
+  },
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "telephone": "+55-21-99387-6390",
+    "contactType": "sales",
+    "availableLanguage": "Portuguese"
+  }
+}
+</script>
+<style>
+:root{
+  --paper:#f7f2df;
+  --paper2:#efe7c8;
+  --ink:#151310;
+  --yellow:#ffd61f;
+  --yellow-deep:#f0b800;
+  --muted:#6b6350;
+  --card:#fffdf4;
+  --stroke:#15131022;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  font-family:"Segoe UI",system-ui,-apple-system,sans-serif;
+  background:var(--paper);
+  color:var(--ink);
+  overflow-x:hidden;
+  line-height:1.6;
+}
+img{max-width:100%;display:block}
+a{color:inherit}
+
+/* hazard stripe utility */
+.hazard{
+  height:22px;
+  background:repeating-linear-gradient(-45deg,var(--ink) 0 18px,var(--yellow) 18px 36px);
+  background-size:200% 100%;
+  animation:hazardMove 14s linear infinite;
+}
+@keyframes hazardMove{from{background-position:0 0}to{background-position:101px 0}}
+
+/* header */
+header{
+  position:fixed;top:0;left:0;right:0;z-index:50;
+  display:flex;align-items:center;justify-content:space-between;
+  padding:12px 5vw;
+  background:linear-gradient(180deg,rgba(247,242,223,.96),rgba(247,242,223,0));
+  animation:fadeDown .8s ease both;
+}
+@keyframes fadeDown{from{opacity:0;transform:translateY(-20px)}to{opacity:1;transform:none}}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none}
+.logo .badge{
+  width:52px;height:52px;flex:none;border-radius:50%;
+  background:var(--yellow);border:3px solid var(--ink);
+  display:grid;place-items:center;
+  box-shadow:3px 3px 0 var(--ink);
+  animation:spinIn 1s cubic-bezier(.2,.8,.3,1.2) both;
+}
+@keyframes spinIn{from{transform:rotate(-160deg) scale(.4);opacity:0}to{transform:none;opacity:1}}
+.logo .badge svg{width:30px;height:30px}
+.logo .word{line-height:1.05}
+.logo .word b{font-size:.98rem;letter-spacing:.06em;display:block}
+.logo .word span{font-size:.62rem;letter-spacing:.3em;color:var(--muted)}
+.hdr-cta{
+  font-size:.85rem;font-weight:800;text-decoration:none;
+  padding:10px 18px;border-radius:12px;border:2px solid var(--ink);
+  background:var(--yellow);color:var(--ink);
+  box-shadow:3px 3px 0 var(--ink);
+  transition:.15s;
+}
+.hdr-cta:hover{transform:translate(-2px,-2px);box-shadow:5px 5px 0 var(--ink)}
+
+/* hero */
+.hero{
+  min-height:100svh;
+  display:grid;grid-template-columns:1.05fr .95fr;align-items:center;
+  gap:4vw;padding:120px 6vw 60px;position:relative;
+}
+.hero-copy .kicker{
+  display:inline-block;font-size:.76rem;font-weight:800;letter-spacing:.24em;text-transform:uppercase;
+  background:var(--ink);color:var(--yellow);border-radius:8px;
+  padding:8px 16px;margin-bottom:22px;
+  animation:slideUp .7s .15s ease both;
+}
+.hero h1{
+  font-size:clamp(2.6rem,6vw,4.8rem);line-height:1;font-weight:900;letter-spacing:-.02em;
+  animation:slideUp .7s .3s ease both;
+}
+.hero h1 .hl{
+  background:linear-gradient(180deg,transparent 62%,var(--yellow) 62%);
+  padding:0 .08em;
+}
+.hero p.sub{
+  margin:22px 0 30px;color:var(--muted);font-size:1.1rem;max-width:46ch;
+  animation:slideUp .7s .45s ease both;
+}
+@keyframes slideUp{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:none}}
+.cta-row{display:flex;gap:14px;flex-wrap:wrap;animation:slideUp .7s .6s ease both}
+.btn{
+  display:inline-flex;align-items:center;gap:10px;
+  font-weight:800;text-decoration:none;font-size:1rem;
+  padding:15px 26px;border-radius:14px;border:2px solid var(--ink);
+  transition:.15s;
+}
+.btn-wa{background:var(--ink);color:var(--yellow);box-shadow:4px 4px 0 var(--yellow-deep)}
+.btn-wa:hover{transform:translate(-2px,-2px);box-shadow:6px 6px 0 var(--yellow-deep)}
+.btn-ghost{background:var(--card);color:var(--ink);box-shadow:4px 4px 0 var(--ink)}
+.btn-ghost:hover{transform:translate(-2px,-2px);box-shadow:6px 6px 0 var(--ink)}
+.hero-art{position:relative;display:grid;place-items:center;animation:heroIn 1s .2s cubic-bezier(.2,.8,.25,1) both}
+@keyframes heroIn{from{opacity:0;transform:translateX(60px) rotate(4deg)}to{opacity:1;transform:none}}
+.hero-art .sun{
+  position:absolute;width:min(36vw,480px);aspect-ratio:1;border-radius:50%;
+  background:var(--yellow);border:3px solid var(--ink);
+  animation:breathe 6s ease-in-out infinite;
+}
+@keyframes breathe{0%,100%{transform:scale(1)}50%{transform:scale(1.05)}}
+.hero-art img{
+  width:min(33vw,440px);border-radius:24px;border:3px solid var(--ink);position:relative;
+  box-shadow:10px 10px 0 rgba(21,19,16,.9);
+  animation:floatY 6s ease-in-out infinite;
+}
+@keyframes floatY{0%,100%{transform:translateY(0) rotate(-1deg)}50%{transform:translateY(-14px) rotate(.5deg)}}
+.hero-chip{
+  position:absolute;bottom:4%;left:2%;
+  background:var(--card);border:2px solid var(--ink);border-radius:12px;
+  padding:10px 16px;font-size:.82rem;box-shadow:3px 3px 0 var(--ink);
+  animation:slideUp .7s .8s ease both;
+}
+.hero-chip b{display:block;font-size:.95rem}
+
+/* sections */
+section{padding:88px 6vw;position:relative}
+.sec-head{max-width:720px;margin-bottom:46px}
+.sec-head .tag{
+  font-size:.74rem;font-weight:800;letter-spacing:.28em;text-transform:uppercase;
+  color:var(--ink);background:var(--yellow);border:2px solid var(--ink);border-radius:8px;
+  display:inline-block;padding:6px 14px;margin-bottom:16px;box-shadow:3px 3px 0 var(--ink);
+}
+.sec-head h2{font-size:clamp(1.8rem,4vw,2.9rem);font-weight:900;letter-spacing:-.01em;line-height:1.08}
+.sec-head p{color:var(--muted);margin-top:14px}
+.reveal{opacity:0;transform:translateY(36px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.8,.25,1)}
+.reveal.in{opacity:1;transform:none}
+
+/* showcase */
+.showcase{display:grid;grid-template-columns:1fr 1fr;gap:4vw;align-items:center}
+.stack{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.stack figure{
+  margin:0;border:3px solid var(--ink);border-radius:20px;overflow:hidden;
+  box-shadow:8px 8px 0 rgba(21,19,16,.9);background:var(--paper2);
+  transition:transform .35s ease;
+}
+.stack figure:first-child{transform:rotate(-2.5deg)}
+.stack figure:last-child{transform:rotate(2deg) translateY(26px)}
+.stack figure:hover{transform:rotate(0) translateY(0) scale(1.03);z-index:2}
+.stack img{width:100%;height:100%;object-fit:cover;aspect-ratio:3/4}
+.model-card h3{font-size:clamp(1.7rem,3vw,2.5rem);font-weight:900}
+.model-card h3 em{font-style:normal;background:linear-gradient(180deg,transparent 60%,var(--yellow) 60%);padding:0 .06em}
+.model-card .chip{
+  display:inline-block;margin:14px 0 20px;font-size:.8rem;font-weight:700;letter-spacing:.06em;
+  border:2px solid var(--ink);border-radius:10px;padding:8px 16px;background:var(--card);
+  box-shadow:3px 3px 0 var(--ink);
+}
+.model-card ul{list-style:none;margin-bottom:26px}
+.model-card li{
+  padding:12px 0;border-bottom:2px dashed var(--stroke);
+  display:flex;gap:12px;align-items:center;color:var(--muted);
+}
+.model-card li::before{
+  content:"";width:12px;height:12px;flex:none;border-radius:3px;
+  background:var(--yellow);border:2px solid var(--ink);transform:rotate(45deg);
+}
+.illus{font-size:.75rem;color:var(--muted);margin-top:16px;display:block}
+
+/* benefits */
+.benefits{background:var(--ink);color:var(--paper)}
+.benefits .sec-head h2{color:var(--paper)}
+.benefits .sec-head p{color:#b9b09a}
+.grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.card{
+  background:#221f19;border:2px solid #3a352a;border-radius:18px;padding:28px 22px;transition:.2s;
+}
+.card:hover{transform:translateY(-6px);border-color:var(--yellow)}
+.card .ic{
+  width:48px;height:48px;border-radius:12px;display:grid;place-items:center;margin-bottom:18px;
+  background:var(--yellow);border:2px solid #000;
+}
+.card h3{font-size:1.05rem;margin-bottom:8px;color:var(--yellow)}
+.card p{font-size:.9rem;color:#b9b09a}
+.reveal.d1{transition-delay:.1s}.reveal.d2{transition-delay:.2s}.reveal.d3{transition-delay:.3s}
+
+/* customers */
+.masonry{display:grid;grid-template-columns:repeat(5,1fr);gap:16px}
+.ph{position:relative;border-radius:16px;overflow:hidden;border:3px solid var(--ink);box-shadow:6px 6px 0 rgba(21,19,16,.85);background:var(--paper2)}
+.ph img{width:100%;height:100%;object-fit:cover;aspect-ratio:3/4;transition:transform .5s ease}
+.ph:hover img{transform:scale(1.06)}
+.ph .lbl{
+  position:absolute;left:0;right:0;bottom:0;padding:24px 10px 8px;
+  font-size:.64rem;color:#fff;
+  background:linear-gradient(180deg,transparent,rgba(0,0,0,.85));
+}
+
+/* visit */
+.visit{
+  background:linear-gradient(180deg,var(--paper),var(--paper2));
+}
+.visit .wrap{display:grid;grid-template-columns:1fr 1fr;gap:4vw;align-items:center}
+.addr{
+  background:var(--card);border:3px solid var(--ink);border-radius:20px;
+  padding:34px;box-shadow:8px 8px 0 rgba(21,19,16,.9);
+}
+.addr h3{font-size:1.3rem;margin-bottom:14px}
+.addr p{color:var(--muted);margin-bottom:8px}
+.addr .line{display:flex;gap:10px;align-items:flex-start;padding:10px 0;border-bottom:2px dashed var(--stroke)}
+.addr .line:last-of-type{border-bottom:none}
+.addr .line svg{flex:none;margin-top:4px}
+.visit-cta{display:grid;gap:14px}
+
+/* footer */
+footer{
+  background:var(--ink);color:var(--paper);
+  padding:48px 6vw 36px;text-align:center;font-size:.85rem;
+}
+footer .logo{justify-content:center;margin-bottom:14px}
+footer .logo .word b{color:var(--paper)}
+footer .logo .word span{color:#b9b09a}
+footer .muted{color:#b9b09a}
+footer .demo-credit{
+  margin-top:16px;display:inline-block;
+  background:var(--yellow);color:var(--ink);border:2px solid #000;
+  border-radius:10px;padding:8px 20px;font-weight:800;letter-spacing:.04em;
+  box-shadow:3px 3px 0 #000;
+}
+footer .lgpd-note{margin-top:14px;font-size:.72rem;color:#8f876f;max-width:60ch;margin-left:auto;margin-right:auto}
+
+/* WhatsApp float */
+.wa-float{
+  position:fixed;right:20px;bottom:20px;z-index:60;
+  width:58px;height:58px;border-radius:50%;
+  background:#25d366;border:3px solid var(--ink);display:grid;place-items:center;
+  box-shadow:4px 4px 0 var(--ink);
+  animation:floatY 4s ease-in-out infinite;
+  transition:.15s;
+}
+.wa-float:hover{transform:scale(1.08)}
+.wa-float svg{width:30px;height:30px;fill:#fff}
+
+/* LGPD banner */
+.cookie{
+  position:fixed;left:16px;right:16px;bottom:16px;z-index:70;
+  max-width:640px;margin:0 auto;
+  background:var(--card);border:3px solid var(--ink);
+  border-radius:16px;padding:16px 18px;
+  display:flex;gap:16px;align-items:center;flex-wrap:wrap;
+  box-shadow:6px 6px 0 rgba(21,19,16,.9);
+  transform:translateY(140%);transition:transform .6s cubic-bezier(.2,.8,.25,1);
+}
+.cookie.show{transform:none}
+.cookie p{font-size:.78rem;color:var(--muted);flex:1;min-width:220px}
+.cookie button{
+  border:2px solid var(--ink);border-radius:10px;padding:10px 22px;font-weight:800;cursor:pointer;
+  background:var(--yellow);color:var(--ink);font-size:.85rem;box-shadow:3px 3px 0 var(--ink);
+}
+
+/* responsive */
+@media(max-width:980px){
+  .hero{grid-template-columns:1fr;text-align:center;padding-top:120px;gap:44px}
+  .hero p.sub{margin-left:auto;margin-right:auto}
+  .cta-row{justify-content:center}
+  .hero-art img,.hero-art .sun{width:min(74vw,400px)}
+  .showcase{grid-template-columns:1fr;gap:56px}
+  .grid4{grid-template-columns:1fr 1fr}
+  .masonry{grid-template-columns:repeat(2,1fr)}
+  .visit .wrap{grid-template-columns:1fr;gap:36px}
+}
+@media(max-width:560px){
+  .grid4{grid-template-columns:1fr}
+  header{padding:10px 4vw}
+  .hdr-cta{display:none}
+  .masonry{gap:10px}
+}
+
+/* reduced motion */
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms !important;animation-iteration-count:1 !important;transition-duration:.01ms !important}
+  html{scroll-behavior:auto}
+  .reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <a class="logo" href="#topo" aria-label="Nilópolis Motos Elétricas">
+    <span class="badge" aria-hidden="true">
+      <svg viewBox="0 0 24 24" fill="none" stroke="#151310" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="17" r="3.4"/><circle cx="18" cy="17" r="3.4"/><path d="M6 17l3.5-7h4l2 4M9.5 10L8 6.5h3M13.5 10L12 6.5m6.5 10.5L15 9"/></svg>
+    </span>
+    <span class="word"><b>NILÓPOLIS</b><span>MOTOS ELÉTRICAS</span></span>
+  </a>
+  <a class="hdr-cta" href="https://wa.me/5521993876390?text=Ol%C3%A1!%20Vi%20a%20p%C3%A1gina%20da%20Nil%C3%B3polis%20Motos%20El%C3%A9tricas%20e%20quero%20saber%20mais." target="_blank" rel="noopener">WhatsApp da loja</a>
+</header>
+
+<!-- abertura -->
+<div class="hero" id="topo">
+  <div class="hero-copy">
+    <span class="kicker">Centro de Nilópolis · RJ</span>
+    <h1>Nilópolis anda de <span class="hl">elétrica</span></h1>
+    <p class="sub">Motos, scooters e bikes elétricas com atendimento direto, no balcão ou no WhatsApp. E dá para pagar no cartão em até 18x.</p>
+    <div class="cta-row">
+      <a class="btn btn-wa" href="https://wa.me/5521993876390?text=Ol%C3%A1!%20Quero%20consultar%20os%20modelos%20dispon%C3%ADveis." target="_blank" rel="noopener">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="#ffd61f"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.5.5c-.2.2-.3.4-.1.7.2.3.9 1.5 2 2.4 1.4 1.2 2.5 1.6 2.9 1.8.3.2.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.6.4 0 .1 0 .7-.4 1.3z"/></svg>
+        Consultar modelos
+      </a>
+      <a class="btn btn-ghost" href="#destaque">Ver o destaque da loja</a>
+    </div>
+  </div>
+  <div class="hero-art">
+    <div class="sun" aria-hidden="true"></div>
+    <img src="img/prod-a.webp" alt="Scooter elétrica em destaque na Nilópolis Motos Elétricas — imagem ilustrativa" width="928" height="1152" fetchpriority="high">
+    <div class="hero-chip"><b>Cartão em até 18x</b> e entrega combinada no WhatsApp</div>
+  </div>
+</div>
+
+<div class="hazard" aria-hidden="true"></div>
+
+<!-- seção 1: destaque -->
+<section id="destaque">
+  <div class="sec-head reveal">
+    <span class="tag">Destaque da loja</span>
+    <h2>A scooter que chama atenção na vitrine</h2>
+    <p>Modelo visto nos posts da loja. Cores, versões e disponibilidade: direto com a equipe.</p>
+  </div>
+  <div class="showcase">
+    <div class="stack reveal">
+      <figure><img src="img/prod-a.webp" alt="Scooter elétrica MODEL31, ângulo frontal — imagem ilustrativa" width="928" height="1152" loading="lazy"></figure>
+      <figure><img src="img/prod-b.webp" alt="Scooter elétrica MODEL31, ângulo lateral — imagem ilustrativa" width="928" height="1152" loading="lazy"></figure>
+    </div>
+    <div class="model-card reveal d1">
+      <h3>MODEL31</h3>
+      <span class="chip">Scooter elétrica urbana</span>
+      <ul>
+        <li>Estilo adventure: carenagem alta, farol em LED e presença de moto grande</li>
+        <li>Silenciosa e sem gasolina: recarrega na tomada</li>
+        <li>Cartão em até 18x, conforme a loja</li>
+        <li>Cores e condições: consulte pelo WhatsApp</li>
+      </ul>
+      <a class="btn btn-wa" href="https://wa.me/5521993876390?text=Ol%C3%A1!%20Quero%20saber%20mais%20sobre%20a%20scooter%20em%20destaque." target="_blank" rel="noopener">Perguntar sobre este modelo</a>
+      <span class="illus">Imagens ilustrativas geradas por IA a partir de fotos publicadas pela loja. MODEL31_NOTE</span>
+    </div>
+  </div>
+</section>
+
+<!-- seção 2: diferenciais -->
+<section class="benefits">
+  <div class="sec-head reveal">
+    <span class="tag">Por que elétrica</span>
+    <h2>Conta simples: tomada ganha de posto</h2>
+    <p>O que muda no dia a dia de quem troca o combustível pela bateria.</p>
+  </div>
+  <div class="grid4">
+    <div class="card reveal">
+      <div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#151310" stroke-width="2" stroke-linecap="round"><path d="M13 2L4 14h6l-1 8 9-12h-6l1-8z"/></svg></div>
+      <h3>Zero gasolina</h3>
+      <p>Recarga na tomada de casa. O posto vira coisa do passado.</p>
+    </div>
+    <div class="card reveal d1">
+      <div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#151310" stroke-width="2" stroke-linecap="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 10h18"/></svg></div>
+      <h3>Cartão em até 18x</h3>
+      <p>A loja parcela no cartão, como anuncia no perfil. Consulte as condições.</p>
+    </div>
+    <div class="card reveal d2">
+      <div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#151310" stroke-width="2" stroke-linecap="round"><path d="M3 14h4l3-8 4 16 3-8h4"/></svg></div>
+      <h3>Silenciosa</h3>
+      <p>Motor elétrico quase sem ruído: outra paz no trânsito.</p>
+    </div>
+    <div class="card reveal d3">
+      <div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#151310" stroke-width="2" stroke-linecap="round"><path d="M14.7 6.3a4.5 4.5 0 0 0-6 6L3 18l3 3 5.7-5.7a4.5 4.5 0 0 0 6-6L14 13l-3-3 3.7-3.7z"/></svg></div>
+      <h3>Manutenção simples</h3>
+      <p>Menos peças móveis, menos desgaste, menos oficina.</p>
+    </div>
+  </div>
+</section>
+
+<!-- seção 3: clientes -->
+<section>
+  <div class="sec-head reveal">
+    <span class="tag">Prova social</span>
+    <h2>Quem já passou por aqui</h2>
+    <p>Registros publicados pela própria loja no Instagram.</p>
+  </div>
+  <div class="masonry reveal">
+    <div class="ph"><img src="img/c03.webp" alt="Entrega de scooter branca publicada pela loja" loading="lazy"><span class="lbl">Foto publicada pela loja no Instagram</span></div>
+    <div class="ph"><img src="img/c02.webp" alt="Cliente em scooter elétrica publicado pela loja" loading="lazy"><span class="lbl">Foto publicada pela loja no Instagram</span></div>
+    <div class="ph"><img src="img/c04.webp" alt="Cliente com bike elétrica publicado pela loja" loading="lazy"><span class="lbl">Foto publicada pela loja no Instagram</span></div>
+    <div class="ph"><img src="img/c14.webp" alt="Cliente com scooters na rua publicado pela loja" loading="lazy"><span class="lbl">Foto publicada pela loja no Instagram</span></div>
+    <div class="ph"><img src="img/c13.webp" alt="Triciclo elétrico em teste noturno publicado pela loja" loading="lazy"><span class="lbl">Foto publicada pela loja no Instagram</span></div>
+  </div>
+</section>
+
+<div class="hazard" aria-hidden="true"></div>
+
+<!-- seção 4: visite -->
+<section class="visit">
+  <div class="sec-head reveal">
+    <span class="tag">Visite a loja</span>
+    <h2>No centro de Nilópolis, perto de você</h2>
+  </div>
+  <div class="wrap">
+    <div class="addr reveal">
+      <h3>Nilópolis Motos Elétricas</h3>
+      <div class="line">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#151310" stroke-width="2" stroke-linecap="round"><path d="M12 21s-7-5.5-7-11a7 7 0 1 1 14 0c0 5.5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>
+        <p>Av. Getúlio Vargas, 2176 — Centro, Nilópolis/RJ</p>
+      </div>
+      <div class="line">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#151310" stroke-width="2" stroke-linecap="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 10h18"/></svg>
+        <p>Cartão em até 18x (conforme anunciado pela loja)</p>
+      </div>
+      <div class="line">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#151310" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg>
+        <p>Horário e disponibilidade: confirme pelo WhatsApp antes de passar na loja</p>
+      </div>
+    </div>
+    <div class="visit-cta reveal d1">
+      <a class="btn btn-wa" href="https://wa.me/5521993876390?text=Ol%C3%A1!%20Quero%20falar%20com%20a%20Nil%C3%B3polis%20Motos%20El%C3%A9tricas." target="_blank" rel="noopener">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="#ffd61f"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.5.5c-.2.2-.3.4-.1.7.2.3.9 1.5 2 2.4 1.4 1.2 2.5 1.6 2.9 1.8.3.2.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.6.4 0 .1 0 .7-.4 1.3z"/></svg>
+        Chamar no WhatsApp
+      </a>
+      <a class="btn btn-ghost" href="https://www.instagram.com/nilopolismotoseletricas/" target="_blank" rel="noopener">@nilopolismotoseletricas no Instagram</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <a class="logo" href="#topo" aria-label="Nilópolis Motos Elétricas">
+    <span class="badge" aria-hidden="true">
+      <svg viewBox="0 0 24 24" fill="none" stroke="#151310" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="17" r="3.4"/><circle cx="18" cy="17" r="3.4"/><path d="M6 17l3.5-7h4l2 4M9.5 10L8 6.5h3M13.5 10L12 6.5m6.5 10.5L15 9"/></svg>
+    </span>
+    <span class="word"><b>NILÓPOLIS</b><span>MOTOS ELÉTRICAS</span></span>
+  </a>
+  <div class="muted">Página demonstrativa sem vínculo comercial. Nenhum preço é exibido; condições apenas com a loja.</div>
+  <span class="demo-credit">Demo feita pela Próxima IA</span>
+  <p class="lgpd-note">Esta página respeita a Lei Geral de Proteção de Dados (Lei nº 13.709/2018). Não coletamos dados pessoais nesta demonstração. Fotos de clientes foram publicadas pela própria loja em seu perfil público no Instagram.</p>
+</footer>
+
+<a class="wa-float" href="https://wa.me/5521993876390?text=Ol%C3%A1!%20Vi%20a%20p%C3%A1gina%20da%20loja%20e%20quero%20saber%20mais." target="_blank" rel="noopener" aria-label="Falar no WhatsApp">
+  <svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.5.5c-.2.2-.3.4-.1.7.2.3.9 1.5 2 2.4 1.4 1.2 2.5 1.6 2.9 1.8.3.2.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.6.4 0 .1 0 .7-.4 1.3z"/></svg>
+</a>
+
+<div class="cookie" id="cookie" role="dialog" aria-label="Aviso de cookies">
+  <p>Nós usamos cookies para melhorar sua experiência. Ao continuar nesta página, você concorda com o uso de cookies, conforme a Lei Geral de Proteção de Dados (LGPD — Lei nº 13.709/2018).</p>
+  <button id="cookieOk" type="button">Aceitar</button>
+</div>
+
+<script>
+const io=new IntersectionObserver((es)=>{
+  es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});
+},{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+if(!reduce){
+  const stack=document.querySelector('.stack');
+  if(stack){
+    addEventListener('scroll',()=>{
+      const r=stack.getBoundingClientRect();
+      const p=Math.min(1,Math.max(0,1-(r.top+r.height/2)/innerHeight));
+      stack.style.transform=`translateY(${(p-.5)*-24}px)`;
+    },{passive:true});
+  }
+}
+
+const ck=document.getElementById('cookie');
+try{
+  if(!localStorage.getItem('lgpd-ok-nilopolis')) setTimeout(()=>ck.classList.add('show'),1600);
+  document.getElementById('cookieOk').addEventListener('click',()=>{
+    localStorage.setItem('lgpd-ok-nilopolis','1');
+    ck.classList.remove('show');
+  });
+}catch(e){ck.classList.add('show');document.getElementById('cookieOk').onclick=()=>ck.classList.remove('show');}
+</script>
+</body>
+</html>
